@@ -1,0 +1,32 @@
+<idea-plugin>
+  <id>dev.jasontorres.candy-cane-snowfall</id>
+  <name>Candy Cane Snowfall</name>
+  <version>1.0.0</version>
+  <vendor>Jason Torres</vendor>
+
+  <description><![CDATA[
+<p>A festive dark theme for JetBrains IDEs. A candy-cane red to pine green gradient with falling snowflakes sits softly behind the whole IDE, with gold accents and a matching editor color scheme.</p>
+<ul>
+  <li>Red-to-green gradient background with snowflakes across editor and tool windows</li>
+  <li>Candy-cane red main toolbar, pine green status bar</li>
+  <li>Red-to-green gradient default buttons and progress bars</li>
+  <li>Gold focus rings, tab underlines, and popup borders</li>
+  <li>Bundled <b>Candy Cane Snowfall</b> editor color scheme, tuned for readability on screen shares and live demos</li>
+  <li>Red, green, and gold icon palette</li>
+</ul>
+<p>Enable it in <b>Settings | Appearance &amp; Behavior | Appearance | Theme</b>. Switch back any time with <b>View | Quick Switch Theme</b>.</p>
+]]></description>
+
+  <change-notes><![CDATA[
+<ul>
+  <li>Initial release.</li>
+</ul>
+]]></change-notes>
+
+  <idea-version since-build="233"/>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="dev.jasontorres.candy-cane-snowfall" path="/CandyCaneSnowfall.theme.json"/>
+  </extensions>
+</idea-plugin>
