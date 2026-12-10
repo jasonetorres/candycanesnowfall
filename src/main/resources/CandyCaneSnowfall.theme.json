@@ -6,13 +6,13 @@
   "editorScheme": "/CandyCaneSnowfall.xml",
   "background": {
     "image": "candy-cane-bg.png",
-    "transparency": 22,
+    "transparency": 18,
     "fill": "scale",
     "anchor": "center"
   },
   "emptyFrameBackground": {
     "image": "candy-cane-welcome.png",
-    "transparency": 85,
+    "transparency": 60,
     "fill": "scale",
     "anchor": "center"
   },
